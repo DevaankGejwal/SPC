@@ -8,7 +8,7 @@ int main()
     int marks;
     char grade;
 
-    // Taking marks as input
+    // Taking marks as input.
     printf("Enter your marks (0-100): ");
     scanf("%d", &marks);
 
