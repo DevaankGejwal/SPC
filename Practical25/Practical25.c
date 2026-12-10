@@ -1,0 +1,33 @@
+#include <stdio.h>
+int main()
+{
+int a[10][10], transpose[10][10];
+int r, c, i, j;
+prinN("Enter rows and columns: ");
+scanf("%d %d", &r, &c);
+prinN("Enter matrix elements:\n");
+for (i = 0; i < r; i++)
+{
+for (j = 0; j < c; j++)
+{
+scanf("%d", &a[i][j]);
+}
+}
+for (i = 0; i < r; i++)
+{
+for (j = 0; j < c; j++)
+{
+transpose[j][i] = a[i][j];
+}
+}
+prinN("Transpose of matrix:\n");
+for (i = 0; i < c; i++)
+{
+for (j = 0; j < r; j++)
+{
+prinN("%d ", transpose[i][j]);
+}
+prinN("\n");
+}
+return 0;
+}
