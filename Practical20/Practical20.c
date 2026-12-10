@@ -1,0 +1,56 @@
+include <stdio.h>
+// Func)on to calculate factorial
+int factorial(int n)
+{
+int fact = 1;
+for(int i = 1; i <= n; i++)
+{
+fact = fact * i;
+}
+return fact;
+}
+// Func)on to check prime number
+int isPrime(int n)
+{
+if(n <= 1)
+{
+return 0;
+}
+for(int i = 2; i < n; i++)
+{
+if(n % i == 0)
+{
+return 0;
+}
+}
+return 1;
+}
+// Func)on to swap two numbers
+void swap(int *a, int *b)
+{
+int temp = *a;
+*a = *b;
+*b = temp;
+}
+int main()
+{
+int n, a, b;
+// Factorial
+prinN("Enter a number to calculate factorial: ");
+scanf("%d", &n);
+prinN("Factorial = %d\n", factorial(n));
+// Prime number
+prinN("\nEnter a number to check prime: ");
+scanf("%d", &n);
+if(isPrime(n))
+prinN("%d is a prime number.\n", n);
+else
+prinN("%d is not a prime number.\n", n);
+// Swapping two numbers
+prinN("\nEnter two numbers to swap: ");
+scanf("%d %d", &a, &b);
+prinN("Before swapping: a = %d, b = %d\n", a, b);
+swap(&a, &b);
+prinN("A`er swapping: a = %d, b = %d\n", a, b);
+return 0;
+}
